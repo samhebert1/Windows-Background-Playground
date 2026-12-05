@@ -1,0 +1,9 @@
+{
+  "name": "windows-background-playground",
+  "version": "0.1.0",
+  "description": "Windows Background Playground — live LAN creative workspace & prototype canvas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

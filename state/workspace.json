@@ -1,0 +1,57 @@
+{
+  "title": "Windows Background Playground",
+  "subtitle": "Network-Reactive Glowing Gradients & Ambient Currents",
+  "status": "Configured — Glowing Gradients + Live Windows Network Telemetry",
+  "updatedAt": "2026-11-22T01:25:45.934Z",
+  "vision": "An interactive Windows desktop background where glowing gradients and ambient currents respond in real time to Windows internet transmission—download surges, upload bursts, and new network connections.",
+  "sections": [
+    {
+      "id": "concept",
+      "title": "Active Visual Direction",
+      "items": [
+        "Glowing gradients & ambient currents driven by live Windows network activity",
+        "Download throughput (↓) drives sweeping cyan / teal / violet luminous currents",
+        "Upload throughput (↑) ignites warm coral / magenta / amber gradient blooms",
+        "New outbound/inbound connections trigger soft luminous ripples across the field",
+        "Idle state stays calm, dark, and slow-drifting so it never distracts while working"
+      ]
+    },
+    {
+      "id": "telemetry",
+      "title": "Windows Network Signals",
+      "items": [
+        "Tier 1 (Wired Now): Real-time adapter bytes/sec (rx/tx) + active TCP connection count via .NET NetworkInterface / IPGlobalProperties (zero admin)",
+        "Tier 2 (Optional Next): Per-process & per-destination packet events via Windows Kernel Network ETW (Microsoft-Windows-Kernel-Network)"
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Desktop Integration Path",
+      "items": [
+        "Prototype & tune gradients live in browser over LAN (desktop + laptop preview)",
+        "Package as a true Windows wallpaper host (WorkerW + WebView2 / Electron / Lively-compatible web wallpaper)"
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Next Creative Tweaks",
+      "items": [
+        "Color palette preference: deep ocean bioluminescence, aurora borealis, sunset synthwave, or custom?",
+        "How subtle vs. vivid should idle and peak-download states feel?",
+        "Should specific apps (browser, games, downloads) shift the hue or keep it purely throughput-driven?"
+      ]
+    }
+  ],
+  "scratchpad": [
+    {
+      "text": "oh hai!",
+      "at": "2026-11-22T01:25:45.934Z",
+      "from": "127.0.0.1"
+    },
+    {
+      "text": "hi",
+      "at": "2026-11-22T01:18:03.767Z",
+      "from": "192.168.86.29"
+    }
+  ]
+}
